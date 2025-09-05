@@ -1,0 +1,14 @@
+# Reservables
+
+A playful app for reserving non-restaurant spaces like beaches, parking spots, and EV chargers.
+
+## Tabs
+- Browse (Home)
+- Pricing (Free, Premium, VIP)
+- How It Works (Coming Soon)
+- About (Coming Soon)
+
+## Tech Stack
+- Frontend: React + TailwindCSS
+- Backend: Node.js + Express
+- Auth & DB: Supabase
